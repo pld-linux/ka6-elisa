@@ -9,7 +9,7 @@ Summary:	Elisa music player
 Summary(pl.UTF-8):	Odtwarzacz muzyczny Elisa
 Name:		ka6-%{kaname}
 Version:	26.08.3
-Release:	1
+Release:	2
 License:	LGPL v3+
 Group:		Applications/Multimedia
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
